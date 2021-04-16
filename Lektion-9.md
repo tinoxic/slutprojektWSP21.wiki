@@ -1,0 +1,1 @@
+Idag har vi ägnat cirka 1 timme åt att lyssna på TE4 programmet. Resterande tid av lektionen ägnade jag åt att göra så att det gick att skapa annonser. Jag har nu lyckats med så att de åker in i databasen men ännu inte lyckats göra så att man kan se annonserna som lagts ut. Så nästa lektion kommer jag ägna åt så man kan se alla sina annonser och andras annonser!
